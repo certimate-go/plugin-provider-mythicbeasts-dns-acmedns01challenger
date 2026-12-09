@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "mythicbeasts-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "clientId",
+        "valueType": "text",
+        "labelKey": "plugin.mythicbeasts-dns.access.clientId"
+      },
+      {
+        "name": "clientSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.mythicbeasts-dns.access.clientSecret",
+        "secret": true
+      }
+    ]
+  }
+}

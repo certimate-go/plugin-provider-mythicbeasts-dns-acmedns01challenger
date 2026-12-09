@@ -1,0 +1,9 @@
+{
+  "plugin.mythicbeasts-dns.name": "MythicBeasts",
+  "plugin.mythicbeasts-dns.description": "通过 MythicBeasts 完成 ACME DNS-01 验证。",
+  "plugin.mythicbeasts-dns.access.clientId": "客户端 ID",
+  "plugin.mythicbeasts-dns.access.clientSecret": "客户端 密钥",
+  "plugin.mythicbeasts-dns.config.apiEndpoint": "API 端点",
+  "plugin.mythicbeasts-dns.config.authApiEndpoint": "认证 API 端点",
+  "plugin.mythicbeasts-dns.config.httpTimeout": "HTTP 超时"
+}

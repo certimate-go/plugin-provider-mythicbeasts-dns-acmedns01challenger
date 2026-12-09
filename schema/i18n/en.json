@@ -1,0 +1,9 @@
+{
+  "plugin.mythicbeasts-dns.name": "MythicBeasts",
+  "plugin.mythicbeasts-dns.description": "ACME DNS-01 via MythicBeasts.",
+  "plugin.mythicbeasts-dns.access.clientId": "Client ID/Username",
+  "plugin.mythicbeasts-dns.access.clientSecret": "Client secret/Password",
+  "plugin.mythicbeasts-dns.config.apiEndpoint": "The endpoint for the API (must implement v2)",
+  "plugin.mythicbeasts-dns.config.authApiEndpoint": "The endpoint for Mythic Beasts' Authentication",
+  "plugin.mythicbeasts-dns.config.httpTimeout": "API request timeout in seconds"
+}

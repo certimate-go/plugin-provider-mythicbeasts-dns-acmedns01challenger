@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "mythicbeasts-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiEndpoint",
+        "valueType": "text",
+        "labelKey": "plugin.mythicbeasts-dns.config.apiEndpoint"
+      },
+      {
+        "name": "authApiEndpoint",
+        "valueType": "text",
+        "labelKey": "plugin.mythicbeasts-dns.config.authApiEndpoint"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.mythicbeasts-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
